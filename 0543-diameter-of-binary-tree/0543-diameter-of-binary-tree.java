@@ -13,35 +13,29 @@
  *     }
  * }
  */
+
 class Solution {
 
-    class Info {
-        int diam;
-        int ht;
+    int diameter = 0;
 
-        public Info(int diam, int ht){
-            this.diam = diam;
-            this.ht = ht;
-        }
-    }
-    public Info diameter(TreeNode root) {
-        if(root == null) {
-            return new Info(0,0);
-        }
-
-        Info leftInfo = diameter(root.left);
-        Info rightInfo = diameter(root.right);
-        int height = Math.max(leftInfo.ht, rightInfo.ht) + 1;
-
-        int rootPassDiam = leftInfo.ht + rightInfo.ht;
-        int notPassDiam = Math.max(leftInfo.diam, rightInfo.diam);
-
-        int maxDiam = Math.max(rootPassDiam, notPassDiam);
-        return new Info(maxDiam, height);
-    }
-    
     public int diameterOfBinaryTree(TreeNode root) {
-        return diameter(root).diam;
-        
+
+        height(root);
+
+        return diameter;
+    }
+
+    public int height(TreeNode root) {
+
+        if(root == null) {
+            return 0;
+        }
+
+        int lh = height(root.left);
+        int rh = height(root.right);
+
+        diameter = Math.max(diameter, lh + rh);
+
+        return 1 + Math.max(lh, rh);
     }
 }
