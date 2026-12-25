@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 ## String
 |  |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0053-maximum-subarray](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 ## Quickselect
 |  |
 | ------- |
@@ -213,4 +216,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0100-same-tree](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Suraj9601/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
